@@ -4,7 +4,7 @@ Machine Learning projects featuring Heart Disease Prediction using SVM and Rando
 
 # 🩺 Heart Disease Prediction (SVM vs. Random Forest)
 
-A Machine Learning project focused on predicting heart disease using the UCI dataset. This project implements data preprocessing, feature scaling, and evaluates predictive accuracy across different classification algorithms.
+I recently worked on a machine learning project focused on predicting heart disease using the UCI Heart Disease dataset. The goal was to compare the predictive performance of Support Vector Machines (SVM) and Random Forest classifiers.
 
 ---
 
